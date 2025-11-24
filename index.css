@@ -30,7 +30,7 @@ text-decoration: none;
  
 }
 body{
-        background-image: url('./Images/Background1.png');
+        background-image: url('Images/Background1.png');
         background-repeat: no-repeat;
         background-attachment: fixed;
         background-size: 122%;
